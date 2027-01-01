@@ -1,0 +1,23 @@
+@font-face {
+  font-family: "Kalpurush";
+  src: url("../assets/fonts/Kalpurush.woff2") format("woff2");
+  font-display: swap;
+}
+
+:root {
+  --scientica-primary: #14532d;
+  --scientica-muted: #f3f4f6;
+  --scientica-radius: 0.5rem;
+}
+
+.scientica-bangla {
+  font-family: "Kalpurush", sans-serif;
+}
+
+.scientica-katex {
+  font-size: 1.05em;
+}
+
+.scientica-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}

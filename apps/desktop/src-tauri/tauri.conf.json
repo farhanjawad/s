@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Scientica Print & Scan",
+  "identifier": "bd.scientica.printscan",
+  "build": {
+    "beforeBuildCommand": "npm run build",
+    "beforeDevCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Scientica Print & Scan",
+        "width": 1100,
+        "height": 760
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "resources": {
+      "../assets/fonts/Kalpurush-v0.258.ttf": "fonts/Kalpurush-v0.258.ttf",
+      "../assets/fonts/LICENSE.txt": "fonts/LICENSE.txt",
+      "../assets/fonts/FONT-SOURCE.txt": "fonts/FONT-SOURCE.txt",
+      "../assets/templates/question-paper.typ": "templates/question-paper.typ",
+      "../assets/templates/omr-sheet.typ": "templates/omr-sheet.typ",
+      "../../../packages/pdf/assets/typst-win/typst-x86_64-pc-windows-msvc/typst.exe": "typst/typst.exe"
+    }
+  }
+}

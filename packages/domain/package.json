@@ -1,0 +1,19 @@
+{
+  "name": "@scientica/domain",
+  "private": true,
+  "version": "0.0.0",
+  "exports": {
+    "./mulberry32": {
+      "types": "./dist/mulberry32.d.ts",
+      "default": "./dist/mulberry32.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}

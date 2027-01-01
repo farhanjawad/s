@@ -1,0 +1,13 @@
+{
+  "name": "@scientica/db",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --env-file=../../.env.local --test tests/*.test.js tests/*.test.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "openapi": "3.1.0",
+  "info": {"title": "Scientica Foundation Contracts", "version": "0.1.0"},
+  "paths": {
+    "/api/print/exams/{examId}/batches": {
+      "post": {
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["examId", "batchId", "quantity"],
+                "properties": {
+                  "examId": {"type": "string"},
+                  "batchId": {"type": "string"},
+                  "quantity": {"type": "integer", "minimum": 1}
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

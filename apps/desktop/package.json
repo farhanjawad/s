@@ -1,0 +1,22 @@
+{
+  "name": "@scientica/desktop",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test",
+    "omr:setup": "python omr/setup.py",
+    "omr:test": "python omr/run_tests.py",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "dependencies": {
+    "@scientica/contracts": "*",
+    "@scientica/domain": "*",
+    "@tauri-apps/api": "^2.13.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1"
+  }
+}

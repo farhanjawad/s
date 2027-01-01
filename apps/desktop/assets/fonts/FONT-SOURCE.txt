@@ -1,0 +1,8 @@
+Kalpurush v0.258 regular TrueType font
+Designer: Md. Tanbin Islam Siyam
+Source: https://fonts.maateen.me/kalpurush/
+Upstream project: https://github.com/potasiyam/Kalpurush
+
+The font page reports SIL Open Font License 1.0. The author's linked upstream
+repository currently distributes LICENSE under SIL Open Font License 1.1;
+that upstream license is preserved verbatim as LICENSE.txt.

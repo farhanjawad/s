@@ -1,0 +1,33 @@
+{
+  "name": "scientica",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "gate:phase0": "node scripts/local-gate.mjs",
+    "lint": "turbo run lint",
+    "setup:check": "node deploy/setup.mjs",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.8",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "npm@12.2.3",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1200.0",
+    "@aws-sdk/s3-request-presigner": "^3.1200.0",
+    "@neon/config": "^1.20.2",
+    "@neon/env": "^2.2.3",
+    "@upstash/redis": "^1.41.1",
+    "dotenv": "^18.0.10"
+  }
+}
