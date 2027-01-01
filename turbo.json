@@ -3,19 +3,42 @@
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
-      "outputs": ["dist/**", ".next/**"]
+      "outputs": [
+        "dist/**",
+        ".next/**"
+      ],
+      "tags": [
+        "ci"
+      ]
     },
     "dev": {
       "cache": false,
-      "persistent": true
+      "persistent": true,
+      "tags": [
+        "ci"
+      ]
     },
-    "lint": {},
+    "lint": {
+      "tags": [
+        "ci"
+      ]
+    },
     "test": {
       "dependsOn": ["^build"],
-      "outputs": ["coverage/**"]
+      "outputs": [
+        "coverage/**"
+      ],
+      "tags": [
+        "ci"
+      ]
     },
     "typecheck": {
-      "dependsOn": ["^build"]
+      "dependsOn": [
+        "^build"
+      ],
+      "tags": [
+        "ci"
+      ]
     }
   }
 }
