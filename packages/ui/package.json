@@ -2,6 +2,22 @@
   "name": "@scientica/ui",
   "private": true,
   "version": "0.0.0",
+  "exports": {
+    "./primitives": {
+      "types": "./dist/primitives.d.ts",
+      "default": "./dist/primitives.js"
+    },
+    "./sanitize": {
+      "types": "./dist/sanitize.d.ts",
+      "default": "./dist/sanitize.js"
+    },
+    "./render": {
+      "types": "./dist/render.d.ts",
+      "default": "./dist/render.js"
+    },
+    "./styles": "./src/styles.css",
+    "./fonts/*": "./assets/fonts/*"
+  },
   "dependencies": {
     "katex": "^0.16.47",
     "prismjs": "^1.30.0",
@@ -11,5 +27,8 @@
     "build": "tsc -p tsconfig.json",
     "test": "node --test",
     "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/prismjs": "^1.26.6"
   }
 }

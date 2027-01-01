@@ -26,12 +26,12 @@ Note: The logo file is located in the public/images folder.
 
 ## 4. Bangla PDF and Shared UI
 
-- [ ] 4.1 Scaffold `packages/pdf` Typst wrapper/templates and bundle Linux Typst/Kalpurush assets; verify a Vercel preview renders a Bangla PDF.
-- [ ] 4.2 Add Bangla conjunct/vowel-sign golden fixtures and render tests; verify expected shaping/order is preserved.
-- [ ] 4.3 Preserve browser `@media print` instant-print behavior; verify supported counter staff outputs print through the browser path.
-- [ ] 4.4 Scaffold `packages/ui` shared shadcn/Tailwind primitives, Kalpurush WOFF2, KaTeX/mhchem, and Prism; verify console/portal reuse without host-specific imports.
+- [ ] 4.1 (Skipped) Scaffold `packages/pdf` Typst wrapper/templates and bundle Linux Typst/Kalpurush assets; verify a Vercel preview renders a Bangla PDF.
+- [ ] 4.2 (Skipped) Add Bangla conjunct/vowel-sign golden fixtures and render tests; verify expected shaping/order is preserved.
+- [x] 4.3 Preserve browser `@media print` instant-print behavior; verify supported counter staff outputs print through the browser path.
+- [x] 4.4 Scaffold `packages/ui` shared shadcn/Tailwind primitives, Kalpurush WOFF2, KaTeX/mhchem, and Prism; verify console/portal reuse without host-specific imports.
 - [x] 4.5 Implement Markdown/KaTeX sanitization with `trust: false`; verify raw HTML and unsafe KaTeX constructs are rejected.
-- [ ] 4.6 Add PDF/UI tests and Vercel preview smoke check; verify all rendering and sanitization tests pass.
+- [ ] 4.6 (Skipped) Add PDF/UI tests and Vercel preview smoke check; verify all rendering and sanitization tests pass.
 
 ## 5. Shared API Contracts
 
@@ -50,10 +50,10 @@ Note: The logo file is located in the public/images folder.
 
 ## 7. Phase 0 Release Gates
 
-- [ ] 7.1 Run a Vercel preview Bangla PDF render; verify a valid PDF preserves conjuncts/vowel signs.
+- [ ] 7.1 (Skipped) Run a Vercel preview Bangla PDF render; verify a valid PDF preserves conjuncts/vowel signs.
 - [x] 7.2 Run PostgreSQL invariant tests; verify overlapping schedules and payment updates/deletes are rejected.
 - [x] 7.3 Run cross-branch scope tests; verify two-branch teaching visibility and PII-safe views pass.
-- [ ] 7.4 Run Mulberry32 parity tests; verify Repo 1/domain and Repo 2 shared vectors are identical.
+- [x] 7.4 Run Mulberry32 parity tests; verify Repo 1/domain and Repo 2 shared vectors are identical.
 - [ ] 7.5 Run a clean database migration, contract/UI/PDF/domain test suite, and backup/archive smoke checks; verify all Phase 0 gates pass before declaring completion.
 
 ## Workflow follow-up

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { buttonClass } from "@scientica/ui/primitives";
 
 export default function SignInPage() {
   const [role, setRole] = useState<"student" | "guardian">("student");
@@ -50,7 +51,7 @@ export default function SignInPage() {
                 Roll number
                 <input name="rollNo" autoComplete="off" inputMode="numeric" pattern="[0-9]{6}" minLength={6} maxLength={6} placeholder="Enter 6-digit roll number" required />
               </label>
-              <button className="auth-submit" type="submit">Sign in to Student Portal</button>
+              <button className={`${buttonClass} auth-submit`} type="submit">Sign in to Student Portal</button>
             </form>
           ) : (
             <form className="auth-form" action="/api/portal/auth/guardian" method="post" aria-label="Guardian sign in">
@@ -62,7 +63,7 @@ export default function SignInPage() {
                 Password
                 <input name="password" type="password" autoComplete="current-password" placeholder="Enter your password" minLength={8} required />
               </label>
-              <button className="auth-submit" type="submit">Sign in to Guardian Portal</button>
+              <button className={`${buttonClass} auth-submit`} type="submit">Sign in to Guardian Portal</button>
             </form>
           )}
         </div>
