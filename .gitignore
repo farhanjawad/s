@@ -10,6 +10,9 @@ coverage/
 *.log
 .neon
 .claude/
+# Keep GitHub workflows in git
+!.github/workflows/*.yml
+!.github/workflows/*.yaml
 .github/
 .agent.md
 .local-smoke/
@@ -17,3 +20,12 @@ deploy/
 sample/
 scripts/
 apps/desktop/src-tauri/target/
+# Keep vercel.json and .vercelignore in git but ignore runtime files
+# Keep vercel.json and .vercelignore in git but ignore runtime files
+.vercel/
+!apps/*/dist/.vercel
+# Vercel deployment artifacts (keep committed)
+.vercelignore
+vercel.json
+.github/workflows/
+
